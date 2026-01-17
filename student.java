@@ -5,5 +5,4 @@ double gpa;
 String email;
 String lastName;
 int phone;
-
 }
