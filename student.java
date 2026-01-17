@@ -1,6 +1,8 @@
 public class student{
 String name;
 int id;
-String phone;
-
+double gpa;
+String email;
+String lastName;
+int phone;
 }
